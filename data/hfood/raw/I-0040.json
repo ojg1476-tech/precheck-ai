@@ -1397,6 +1397,17 @@
 "ADDR": "서울특별시 동대문구 이문로  88 민족통일빌딩 1401호(이문동)"
 },
 {
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-35",
+"BSSH_NM": "주식회사 닥터오레고닌",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "왕느릅나무껍질추출분말(E50)",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "강원특별자치도 춘천시 신북읍 배후령길 81-10 , 바이오융합관(농업전문창업보육센터) 206호"
+},
+{
 "PRMS_DT": "20100712",
 "DAY_INTK_CN": "Silymarin으로서 130mg",
 "IFTKN_ATNT_MATR_CN": "1) 알레르기 반응이 나타나는 경우에는 섭취를 중단하십시오\n2) 설사, 위통, 복부팽만 등의 위장관계 장애가 나타나는 경우에는 섭취를 주의 하십시오",
@@ -2711,7 +2722,7 @@
 "IFTKN_ATNT_MATR_CN": "",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2019-8",
 "BSSH_NM": "풀무원건강생활(주)",
-"FNCLTY_CN": "혈관 건강 개선을 통해 혈행개선에 도움을 줄 수 있습니다.",
+"FNCLTY_CN": "",
 "APLC_RAWMTRL_NM": "상황버섯등 추출복합물",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "충청북도 증평군 도안면 원명로 35"
@@ -5060,6 +5071,17 @@
 "ADDR": "서울특별시 송파구 백제고분로27길 6-14 (삼전동,뉴트리랩)"
 },
 {
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-40",
+"BSSH_NM": "(주)에이피테크놀로지",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "2’-O-푸코실락토오스(2’-FL)",
+"INDUTY_NM": "건강기능식품전문제조업",
+"ADDR": "경기도 화성시 만세구 팔탄면 서근내길 59-5(팔탄면) ,14-59"
+},
+{
 "PRMS_DT": "20141211",
 "DAY_INTK_CN": "",
 "IFTKN_ATNT_MATR_CN": "",
@@ -5149,11 +5171,11 @@
 },
 {
 "PRMS_DT": "20220203",
-"DAY_INTK_CN": "젤텍저분자콜라겐 (GT Collagen)으로서 2 g/일",
+"DAY_INTK_CN": "",
 "IFTKN_ATNT_MATR_CN": "",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2022-5",
 "BSSH_NM": "(주)서흥",
-"FNCLTY_CN": "피부 보습에 도움을 줄 수 있음",
+"FNCLTY_CN": "",
 "APLC_RAWMTRL_NM": "저분자콜라겐펩타이드SH",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "충청북도 청주시 흥덕구 오송읍  오송생명로 61 (주)서흥"
@@ -5396,7 +5418,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2022-32",
 "BSSH_NM": "코스맥스엔비티(주)",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "Lactobacillus plantarum TWK10 프로바이오틱스",
+"APLC_RAWMTRL_NM": "Lactiplantibacillus plantarum TWK10 프로바이오틱스",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "경기도 이천시 마장면 덕평로663번길 127-16"
 },
@@ -5710,14 +5732,25 @@
 },
 {
 "PRMS_DT": "20220203",
-"DAY_INTK_CN": "젤텍저분자콜라겐 (GT Collagen)으로서 2 g/일",
-"IFTKN_ATNT_MATR_CN": "○ 천연물 소재의 추출물 복용 시 있을 수 있는 경미한 소화불량이 있을 수 있음○ 특정질환(알레르기 체질 등)이 있는 분은 섭취에 주의",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2022-6",
 "BSSH_NM": "(주)젤텍",
-"FNCLTY_CN": "피부 보습에 도움을 줄 수 있음",
+"FNCLTY_CN": "",
 "APLC_RAWMTRL_NM": "저분자콜라겐펩타이드GT",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "부산광역시 강서구 녹산산업중로 161 (주)젤텍"
+},
+{
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-36",
+"BSSH_NM": "주식회사 씨에이치랩스",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "계피줄기껍질추출물",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "서울특별시 영등포구 버드나루로 47 (영등포동2가) 고촌빌딩 5층 (주)씨에이치랩스"
 },
 {
 "PRMS_DT": "20231006",
@@ -7304,6 +7337,17 @@
 "ADDR": "서울특별시 종로구 새문안로 58(신문로2가,엘지광화문빌딩  11층)"
 },
 {
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-37",
+"BSSH_NM": "주식회사 쓰리에이치랩스",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "병풀추출물",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "경기도 고양시 일산서구 킨텍스로 240(대화동, 킨텍스 꿈에그린) 오피스동 1607호"
+},
+{
 "PRMS_DT": "20241120",
 "DAY_INTK_CN": "참당귀황기추출복합물(SHPro)으로서 600 mg/일",
 "IFTKN_ATNT_MATR_CN": "영유아, 어린이, 임산부 및 수유부는 섭취에 주의 / 특정질환(알레르기 체질 등)이 있는 분은 섭취에 주의 / 이상사례 발생 시 섭취를 중단하고 전문가와 상담할 것",
@@ -7365,7 +7409,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-30",
 "BSSH_NM": "주식회사 함소아제약 익산공장",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "무청열수추출분말(RGFIT)",
+"APLC_RAWMTRL_NM": "무청추출분말(RGE)",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "전북특별자치도 익산시 삼기면 산단오룡길 88(삼기면) 주식회사 함소아제약 익산공장"
 },
@@ -7722,6 +7766,17 @@
 "ADDR": "전북특별자치도 완주군 봉동읍 테크노밸리2로 91 한풍네이처팜"
 },
 {
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-41",
+"BSSH_NM": "수안뉴트라코리아 주식회사",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "레몬버베나·히비스커스추출복합물",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "서울특별시 서초구 바우뫼로7길 8(우면동, 우면종합상가) 3층 306-26호"
+},
+{
 "PRMS_DT": "20250625",
 "DAY_INTK_CN": "",
 "IFTKN_ATNT_MATR_CN": "",
@@ -8025,7 +8080,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-29",
 "BSSH_NM": "주식회사 뉴온",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "신이추출물",
+"APLC_RAWMTRL_NM": "목련꽃봉오리추출물",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "경기도 용인시 기흥구 동백중앙로 61-19 옐로우존 302호"
 },
@@ -8072,6 +8127,17 @@
 "APLC_RAWMTRL_NM": "미배아발효분말",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "서울특별시 송파구 백제고분로 233 (삼전동, 디케이빌딩) 3층"
+},
+{
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-38",
+"BSSH_NM": "(주)두본(서울지점)",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "노루궁뎅이버섯추출분말",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "서울특별시 강서구 공항대로 463(등촌동, 현일빌딩) 6층"
 },
 {
 "PRMS_DT": "20251117",
@@ -8355,7 +8421,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-31",
 "BSSH_NM": "롯데웰푸드(주)",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "황칠나무잎·줄기추출물",
+"APLC_RAWMTRL_NM": "황칠나무잎추출물",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "서울특별시 영등포구 양평로21길 25(양평동4가)"
 },
@@ -8454,7 +8520,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-32",
 "BSSH_NM": "네오그린",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "황칠나무잎·줄기추출물",
+"APLC_RAWMTRL_NM": "황칠나무잎추출물",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "서울특별시 마포구 월드컵북로6길 42(동교동) 3층"
 },
@@ -8520,7 +8586,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-33",
 "BSSH_NM": "(주)에이스바이옴",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "Lacticaseibacillus paracasei s",
+"APLC_RAWMTRL_NM": "Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01)",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "서울특별시 강남구 영동대로 511 (삼성동) 트레이드타워 42층 4203호"
 },
@@ -8553,9 +8619,20 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2026-28",
 "BSSH_NM": "보람바이오주식회사",
 "FNCLTY_CN": "",
-"APLC_RAWMTRL_NM": "소엽추출물",
+"APLC_RAWMTRL_NM": "차즈기추출물",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "충청남도 천안시 동남구 만남로 9 (신부동, 더샾오피스텔) 237-40호"
+},
+{
+"PRMS_DT": "20261125",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-39",
+"BSSH_NM": "(주)바이오포트코리아",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "어린배추출물",
+"INDUTY_NM": "건강기능식품벤처제조업",
+"ADDR": "부산광역시 기장군 장안읍 반룡산단1로 36(장안읍)"
 },
 {
 "PRMS_DT": "20260518",
@@ -8567,5 +8644,16 @@
 "APLC_RAWMTRL_NM": "감태추출물",
 "INDUTY_NM": "개인(기타)",
 "ADDR": "전북특별자치도 완주군 이서면 농생명로 245"
+},
+{
+"PRMS_DT": "20261124",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2026-42",
+"BSSH_NM": "주식회사 쓰리에이치랩스",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "증숙생강추출분말(GGE03)",
+"INDUTY_NM": "수입식품등 수입ㆍ판매업",
+"ADDR": "경기도 고양시 일산서구 킨텍스로 240(대화동, 킨텍스 꿈에그린) 오피스동 1607호"
 }
 ]
