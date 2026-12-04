@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "note": "식약처 단속·제도 소식. 직접 고른 항목(manual)과 보도자료에서 자동으로 모은 항목(auto)이 섞여 있다.",
  "items": [
+  {
+   "id": "A26120300",
+   "date": "2026-12-03",
+   "cats": [
+    "food"
+   ],
+   "kind": "단속",
+   "origin": "auto",
+   "title": "[보도참고] 알레르기 유발물질 미표시 즉석조리식품 회수 조치",
+   "summary": "",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50567",
+   "source": "식약처 보도자료"
+  },
   {
    "id": "A26120100",
    "date": "2026-12-01",
