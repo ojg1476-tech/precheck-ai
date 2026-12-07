@@ -7349,11 +7349,11 @@
 },
 {
 "PRMS_DT": "20241120",
-"DAY_INTK_CN": "참당귀황기추출복합물(SHPro)으로서 600 mg/일",
-"IFTKN_ATNT_MATR_CN": "영유아, 어린이, 임산부 및 수유부는 섭취에 주의 / 특정질환(알레르기 체질 등)이 있는 분은 섭취에 주의 / 이상사례 발생 시 섭취를 중단하고 전문가와 상담할 것",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "2024-28",
 "BSSH_NM": "(주)서흥헬스케어",
-"FNCLTY_CN": "전립선 건강 유지에 도움을 줄 수 있음",
+"FNCLTY_CN": "",
 "APLC_RAWMTRL_NM": "참당귀황기추출복합물(SHPro®)",
 "INDUTY_NM": "건강기능식품전문제조업",
 "ADDR": "충청북도 청주시 청원구 오창읍 연구단지로 216"
@@ -8138,6 +8138,17 @@
 "APLC_RAWMTRL_NM": "노루궁뎅이버섯추출분말",
 "INDUTY_NM": "수입식품등 수입ㆍ판매업",
 "ADDR": "서울특별시 강서구 공항대로 463(등촌동, 현일빌딩) 6층"
+},
+{
+"PRMS_DT": "20050607",
+"DAY_INTK_CN": "",
+"IFTKN_ATNT_MATR_CN": "",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "2005-11",
+"BSSH_NM": "대상(주)군산공장",
+"FNCLTY_CN": "",
+"APLC_RAWMTRL_NM": "이소말토올리고당",
+"INDUTY_NM": "건강기능식품전문제조업",
+"ADDR": "전북특별자치도 군산시 외항로 884"
 },
 {
 "PRMS_DT": "20251117",
