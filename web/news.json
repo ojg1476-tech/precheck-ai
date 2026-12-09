@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "note": "식약처 단속·제도 소식. 직접 고른 항목(manual)과 보도자료에서 자동으로 모은 항목(auto)이 섞여 있다.",
  "items": [
+  {
+   "id": "A26120900",
+   "date": "2026-12-09",
+   "cats": [
+    "food"
+   ],
+   "kind": "제도",
+   "origin": "auto",
+   "title": "[보도참고] 식약처, 신규 영업자의 식품 표시 정책 이해도 제고를 위한 설명회 개최",
+   "summary": "",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50588",
+   "source": "식약처 보도자료"
+  },
+  {
+   "id": "A26120901",
+   "date": "2026-12-09",
+   "cats": [
+    "food"
+   ],
+   "kind": "단속",
+   "origin": "auto",
+   "title": "어린이 기호식품 판매업소 대상, 영양성분 등 표시 점검 결과 발표",
+   "summary": "",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50587",
+   "source": "식약처 보도자료"
+  },
   {
    "id": "A26120300",
    "date": "2026-12-03",
