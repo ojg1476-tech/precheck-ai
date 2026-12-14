@@ -1135,12 +1135,12 @@
 },
 {
 "WT_UNIT": "CFU",
-"PRIMARY_FNCLTY": "(국문) 면역과민반응에 의한 피부상태 개선에 도움을 줄 수 있음 (생리활성기능 2등급)",
-"IFTKN_ATNT_MATR_CN": "",
+"PRIMARY_FNCLTY": "(국문) 면역과민반응에 의한 피부상태 개선에 도움을 줄 수 있음\n(영문) May help to improve skin condition by reducing hypersensitivity reaction",
+"IFTKN_ATNT_MATR_CN": "(1) 영ˑ아, 임산부 및 수유부는 섭취를 피할 것\n(2) 알레르기 체질 등은 개인에 따라 과민반응을 나타낼 수 있음\n(3) 이상 사례 발생 시 섭취를 중단하고 전문가와 상담할 것",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "제2013-11호",
-"DAY_INTK_LOWLIMIT": "10,000,000,000 (CFU)",
-"DAY_INTK_HIGHLIMIT": "1,000,000,000,000 (CFU)",
-"RAWMTRL_NM": "과채유래유산균(L.plantarum CJLP133)(기능성원료인정제2013-11호)"
+"DAY_INTK_LOWLIMIT": "1,000,000,000,000 (CFU)",
+"DAY_INTK_HIGHLIMIT": "10,000,000,000 (CFU)",
+"RAWMTRL_NM": "Lactiplantibacillus plantarum CJLP133 프로바이오틱스(제2013-11호)"
 },
 {
 "WT_UNIT": "mg",
@@ -1269,15 +1269,6 @@
 "RAWMTRL_NM": "피엘에이지(PLAG, 1-palmitoyl-2-linoleoyl-3-acetyl-rac-glycerol)(기능성원료인정제2013-35호)"
 },
 {
-"WT_UNIT": "mg/일",
-"PRIMARY_FNCLTY": "(국문)\n(1) 자외선에 의한 피부손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음\n(2) 체지방 감소에 도움을 줄 수 있음\n(3) 피부보습에 도움을 줄 수 있음\n(영문)\n(1) May help to maintain skin health from skin damage by UV radiation\n(2) May help to reduce body fat\n(3) May help to maintain skin moisturizing",
-"IFTKN_ATNT_MATR_CN": "-",
-"HF_FNCLTY_MTRAL_RCOGN_NO": "제2013-5호",
-"DAY_INTK_LOWLIMIT": "300 (mg/일)",
-"DAY_INTK_HIGHLIMIT": "300 (mg/일)",
-"RAWMTRL_NM": "핑거루트추출물(판두라틴)(제2013-5호)"
-},
-{
 "WT_UNIT": "mg",
 "PRIMARY_FNCLTY": "(국문) 자외선에 의한 피부손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음, 체지방 감소에 도움을 줄 수 있음, 피부보습에 도움을 줄 수 있음 (영문) May help to maintain skin health from skin damage by UV radiation, May help to reduce body fat, May help to maintain skin moisturizing",
 "IFTKN_ATNT_MATR_CN": "",
@@ -1285,6 +1276,15 @@
 "DAY_INTK_LOWLIMIT": "600 (mg)",
 "DAY_INTK_HIGHLIMIT": "600 (mg)",
 "RAWMTRL_NM": "핑거루트추출분말(판두라틴)(기능성원료인정제2013-5호)"
+},
+{
+"WT_UNIT": "mg/일",
+"PRIMARY_FNCLTY": "(국문)\n(1) 자외선에 의한 피부손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음\n(2) 체지방 감소에 도움을 줄 수 있음\n(3) 피부보습에 도움을 줄 수 있음\n(영문)\n(1) May help to maintain skin health from skin damage by UV radiation\n(2) May help to reduce body fat\n(3) May help to maintain skin moisturizing",
+"IFTKN_ATNT_MATR_CN": "-",
+"HF_FNCLTY_MTRAL_RCOGN_NO": "제2013-5호",
+"DAY_INTK_LOWLIMIT": "300 (mg/일)",
+"DAY_INTK_HIGHLIMIT": "300 (mg/일)",
+"RAWMTRL_NM": "핑거루트추출물(판두라틴)(제2013-5호)"
 },
 {
 "WT_UNIT": "mg/일",
@@ -2998,12 +2998,12 @@
 },
 {
 "WT_UNIT": "mg/일",
-"PRIMARY_FNCLTY": "(국문) ① 피부 보습에 도움을 줄 수 있음, ② 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음, ③ 관절 건강에 도움을 줄 수 있음\n(영문) ① May help to moisturize (dry) skin, ② May help to maintain good skin health by protecting against damage from UV exposure, ③ May help to maintain healthy joint",
+"PRIMARY_FNCLTY": "(국문) ① 피부 보습에 도움을 줄 수 있음\n② 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음\n③ 관절 건강에 도움을 줄 수 있음\n(영문) ① May help to moisturize (dry) skin\n② May help to maintain good skin health by protecting against damage from UV exposure\n③ May help to maintain healthy joint",
 "IFTKN_ATNT_MATR_CN": "(1) 영·유아, 어린이, 임산부 및 수유부는 섭취를 피할 것\n(2) 특정질환(알레르기 체질 등)이 있는 분은 섭취에 주의할 것\n(3) 이상사례 발생 시 섭취를 중단하고 전문가와 상담할 것",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "제2023-35호",
 "DAY_INTK_LOWLIMIT": "600 (mg/일)",
 "DAY_INTK_HIGHLIMIT": "600 (mg/일)",
-"RAWMTRL_NM": "난각막분말(DEMⓇ)(제2023-35호)"
+"RAWMTRL_NM": "난각막분말(제2023-35호)"
 },
 {
 "WT_UNIT": "mg/일",
@@ -3399,7 +3399,7 @@
 "HF_FNCLTY_MTRAL_RCOGN_NO": "제2024-9호",
 "DAY_INTK_LOWLIMIT": "500 (mg/일)",
 "DAY_INTK_HIGHLIMIT": "500 (mg/일)",
-"RAWMTRL_NM": "난각막가수분해물(NEM®)(제2024-9호)"
+"RAWMTRL_NM": "난각막가수분해물(제2024-9호)"
 },
 {
 "WT_UNIT": "mg/일",
@@ -3538,7 +3538,7 @@
 },
 {
 "WT_UNIT": "mg/일",
-"PRIMARY_FNCLTY": "(국문) ① 자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음\n② 피부 보습에 도움을 줄 수 있음\n(영문) ① May help to maintain skin health from skin damage by UV radiation\n② May help to maintain skin moisturizing",
+"PRIMARY_FNCLTY": "(국문)\n․자외선에 의한 피부 손상으로부터 피부 건강을 유지하는데 도움을 줄 수 있음\n․피부 보습에 도움을 줄 수 있음\n․관절 및 연골 건강에 도움을 줄 수 있음\n(영문)\n․May help to maintain skin health from skin damage by UV radiation\n․May help to maintain skin moisturizing\n․May help to maintain joint and cartilage health",
 "IFTKN_ATNT_MATR_CN": "(1) 영유아, 어린이, 임산부 및 수유부는 섭취를 피할 것\n(2) 특정질환(알레르기 체질 등)이 있는 분은 섭취에 주의할 것\n(3) 이상사례 발생 시 섭취를 중단하고 전문가와 상담할 것\n(4) 호르몬제 등 의약품 복용 시 전문가와 상담할 것",
 "HF_FNCLTY_MTRAL_RCOGN_NO": "제2025-28호",
 "DAY_INTK_LOWLIMIT": "500 (mg/일)",
