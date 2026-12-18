@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "note": "식약처 단속·제도 소식. 직접 고른 항목(manual)과 보도자료에서 자동으로 모은 항목(auto)이 섞여 있다.",
  "items": [
+  {
+   "id": "A26121800",
+   "date": "2026-12-18",
+   "cats": [
+    "food"
+   ],
+   "kind": "단속",
+   "origin": "auto",
+   "title": "식약처, ‘난임 탈출’, ‘임신 성공’ 내세운 식품 부당 광고 38개 업소 적발",
+   "summary": "",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50619",
+   "source": "식약처 보도자료"
+  },
+  {
+   "id": "A26121701",
+   "date": "2026-12-17",
+   "cats": [
+    "food"
+   ],
+   "kind": "단속",
+   "origin": "auto",
+   "title": "[보도참고] 알레르기 유발물질 미표시 체중조절용 조제식품 회수 조치",
+   "summary": "",
+   "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50615",
+   "source": "식약처 보도자료"
+  },
   {
    "id": "A26121500",
    "date": "2026-12-15",
