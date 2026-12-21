@@ -54,6 +54,18 @@ def main():
         cur = by.get(k)
         m = mask_of(r)
         by[k] = [cur[0] if cur else name, (cur[1] if cur else 0) | m]
+    # 2026-12 부터 공공데이터 응답에 EFFECT_YN1·2·3 값이 모두 비어 나온다(미백·주름 보고 7천여 개가 사라짐).
+    # 그 값이 하나도 없으면 직전 표의 미백·주름·자외선 비트를 같은 이름 품목에 이어 붙인다(새로 빠진 품목은 그대로 빠짐).
+    prev_path = ROOT / "rules" / "cos_products.json"
+    if not any(r.get(k) for r in rows for k in ("EFFECT_YN1", "EFFECT_YN2", "EFFECT_YN3")) and prev_path.exists():
+        prev = json.loads(prev_path.read_text(encoding="utf-8"))
+        kept = 0
+        for name, m in prev.get("p", []):
+            k = _norm_map(clean_listing(name))[0]
+            if k in by and m & 7 & ~by[k][1]:
+                by[k][1] |= m & 7
+                kept += 1
+        print(f"EFFECT_YN 값 없음 → 직전 표에서 기능 비트 {kept:,}개 이어 붙임")
     p = sorted(by.values(), key=lambda x: x[0])
     data = {"source": "공공데이터포털 식품의약품안전처_기능성화장품 보고품목정보 (FtnltCosmRptPrdlstInfoService01)",
             "bits": BITS, "p": p}
